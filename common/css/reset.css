@@ -1,0 +1,202 @@
+html,
+body,
+body div,
+span,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+abbr,
+address,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+samp,
+small,
+strong,
+sub,
+sup,
+var,
+b,
+i,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  letter-spacing: 0;
+  line-height: normal;
+  vertical-align: baseline;
+  word-break: keep-all;
+  word-wrap: break-word;
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+}
+
+header,
+footer,
+section,
+article,
+aside,
+nav,
+hgroup,
+details,
+menu,
+figure,
+figcaption {
+  display: block;
+}
+
+select::-ms-expand {
+  display: none;
+}
+
+/* input 입력시 (X) 버튼 비노출 */
+input[type="search"]::-webkit-search-cancel-button {
+  display: none;
+} /* chrome */
+input[type="search"]::-ms-clear,
+input[type="search"]::-ms-reveal {
+  display: none;
+} /* ie */
+input[type="text"]::-ms-clear,
+input[type="email"]::-ms-clear {
+  display: none;
+} /* ie */
+/* input type=number 화살표 비노출 */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+body {
+  color: #000;
+  -webkit-text-size-adjust: none;
+}
+
+img {
+  border: 0;
+  vertical-align: middle;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+a:active,
+a:visited {
+  text-decoration: none;
+}
+
+a:focus,
+button:focus {
+  outline-style: auto;
+}
+
+table {
+  table-layout: fixed;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+input,
+textarea,
+select {
+  color: #333;
+  letter-spacing: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+caption,
+legend,
+label.hidden,
+.invisible {
+  position: absolute;
+  left: -9999px;
+  font-size: 0;
+  line-height: 0%;
+  overflow: hidden;
+}
+
+em {
+  font-style: normal;
+}
+
+label {
+  cursor: pointer;
+}
+
+a,
+a > span,
+button,
+button > span {
+  letter-spacing: 0px;
+}
+
+button {
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+  font-family: "NanumBarunGothic", sans-serif;
+  padding: 0;
+  margin: 0;
+}

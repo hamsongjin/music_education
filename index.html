@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>음악</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+           <ul>
+               <li class="info">활동 안내</li>
+               <li class="first_class">1교시</li>
+               <li class="second_class">2교시</li>
+               <li class="activity_finish">활동 마무리</li>
+           </ul>
+        </nav>
+        <div class="screen__bt-wrap">
+           <ul>
+               <li><button class="screen__bt">화면 크기</button></li>
+               <li><button class="close__bt">닫기</button></li>
+           </ul>
+        </div>
+   </header>
+    <main>
+        <div class="audio_wrap">
+            <audio id="first-class-music" src="./mp3/01_뭉게구름.mp3" controls></audio>
+            <audio id="first-class-quiz1-music" src="./mp3/01_1.mp3" controls></audio>
+            <audio id="first-class1-music" src="./mp3/01_2.mp3" controls></audio>
+            <audio id="first-class-quiz2-music" src="./mp3/01_2.mp3" controls></audio>
+            <audio id="second-class-music" src="./mp3/02_진도아리랑.mp3" controls></audio>
+            <audio id="second-class-quiz1-music" src="./mp3/02_1.mp3" controls></audio>
+            <audio id="second-class2-music" src="./mp3/02_2.mp3" controls></audio>
+            <audio id="second-class-quiz2-music" src="./mp3/02_2.mp3" controls></audio>
+            <audio id="second-class3-music" src="./mp3/02_2.mp3" controls></audio>
+            <audio src="" id="popup-audio"></audio>
+        </div>
+        <section id="intro" class="intro">
+            <div  class="intro__wrap">
+                <img src="./images/intro-title.png" alt="즐거운 노래 교실">
+                <div class="intro__bt-wrap">
+                    <button class="intro__bt">시작하기</button>
+                    <div class="intro__finger finger">
+                        <img src="./images/finger.png" alt="클릭 유도">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="activity-info">
+            <video id="activity-video" width="1750" height="100%" controls>
+                <source src="./media/intro.mp4" type="video/mp4">
+            </video>  
+        </section>
+
+        <!-- 1교시 -->
+        <section id="first-class" class="first-class">
+            <div class="class-wrap">
+                <div class="player">
+                    <div class="player__title">
+                        <h3 class="player-music__title yellow--txt-shadow">뭉게구름</h3>
+                        <p class="player-lyrics__title">이정선 작사&#47;작곡</p>
+                    </div>
+                    <div class="player__bar">
+                        <div class="player__progress">
+                            <div class="player__progress-bar"></div>
+                        </div>
+                        <div class="player__controls">
+                            <ul>
+                                <li>
+                                    <button class="player__play-bt" data-music="first-class"><span>재생</span></button>
+                                    <button class="player__pause-bt" data-music="first-class"><span>일시정지</span></button>
+                                </li>
+                                <li>
+                                    <button class="player__replay-bt"><span>다시듣기</span></button>
+                                </li>
+                            </ul>
+                            <div class="player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="music">
+                    <img src="./images/first-music.png" alt="뭉게구름 악보">
+                    <div class="music__check blink--effect">
+                        <img src="./images/first-class-blink.png" alt="">
+                    </div>
+                    <div class="music__hidden-box first-hidden-box blink--effect">1</div>
+                    <div class="music__hidden-box second-hidden-box blink--effect">2</div>
+                </div>
+            </div>
+            <div class="footer-bt-wrap">
+                <button class="footer__next-bt blue--bt">
+                    다음으로
+                </button>
+                <div class="footer__next__bt-finger finger">
+                    <img src="./images/finger.png" alt="클릭 유도">
+                </div>
+            </div>
+        </section>
+
+        <section id="first-class-quiz1" class="activity-quiz">
+            <div class="quiz">
+                <div class="class-wrap">
+                    <div class="player">
+                        <div class="player__title">
+                            <h3 class="player-music__title yellow--txt-shadow">뭉게구름</h3>
+                            <p class="player-lyrics__title">이정선 작사&#47;작곡</p>
+                        </div>
+                        <div class="player__bar">
+                            <div class="player__progress">
+                                <div class="player__progress-bar"></div>
+                            </div>
+                            <div class="player__controls">
+                                <ul>
+                                    <li>
+                                        <button class="player__play-bt blue--txt" data-music="first-class1"><span>재생</span></button>
+                                        <button class="player__pause-bt blue--txt" data-music="first-class1"><span>일시정지</span></button>
+                                    </li>
+                                    <li>
+                                        <button class="player__replay-bt blue--txt" data-music="first-class1"><span>다시듣기</span></button>
+                                    </li>
+                                </ul>
+                                <div class="player__finger finger">
+                                    <img src="./images/finger.png" alt="클릭 유도">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="music-quiz music-quiz1">
+                        <div class="music-quiz__question">
+                            <p class="music-quiz__num">1</p>에 들어갈 적절한 음악 요소는 무엇일까요?
+                        </div>
+                        <div class="music-quiz__cont">
+                            <img src="./images/music-quiz1.png" alt="">
+                            <div class="music__hidden-box first-hidden-box">1</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quiz__choice">
+                    <p class="quiz__choice-txt">정답이라고 생각되는 버튼을 클릭해 주세요.</p>
+                    <ul class="quiz__choice-list">
+                        <li><button class="quiz__choice-bt" data-value="1"><span class="quiz__choice-num">1</span>붙임줄</button></li>
+                        <li><button class="quiz__choice-bt" data-value="2"><span class="quiz__choice-num">2</span>이음줄</button></li>
+                        <li><button class="quiz__choice-bt" data-value="3"><span class="quiz__choice-num">3</span>없음</button></li>
+                    </ul>
+                </div>
+                <div class="quiz__button-wrap">
+                    <ul>
+                        <li>
+                            <button class="quiz__retry-bt purple--bt">다시 선택하기</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                        <li>
+                            <button class="quiz__answer-bt blue--bt">정답 확인</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="first-class1" class="first-class">
+            <div class="class-wrap">
+                <div class="player">
+                    <div class="player__title">
+                        <h3 class="player-music__title yellow--txt-shadow">뭉게구름</h3>
+                        <p class="player-lyrics__title">이정선 작사&#47;작곡</p>
+                    </div>
+                    <div class="player__bar">
+                        <div class="player__progress">
+                            <div class="player__progress-bar"></div>
+                        </div>
+                        <div class="player__controls">
+                            <ul>
+                                <li>
+                                    <button class="player__play-bt"><span>재생</span></button>
+                                    <button class="player__pause-bt"><span>일시정지</span></button>
+                                </li>
+                                <li>
+                                    <button class="player__replay-bt"><span>다시듣기</span></button>
+                                </li>
+                            </ul>
+                            <div class="player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="music">
+                    <img src="./images/first-music.png" alt="뭉게구름 악보">
+                    <div class="music__hidden-box second-hidden-box blink--effect">2</div>
+                </div>
+            </div>
+            <div class="footer-bt-wrap">
+                <button class="footer__next-bt blue--bt">
+                    다음으로
+                </button>
+                <div class="footer__next__bt-finger finger">
+                    <img src="./images/finger.png" alt="클릭 유도">
+                </div>
+            </div>
+        </section>
+
+        <section id="first-class-quiz2" class="activity-quiz">
+            <div class="quiz">
+                <div class="class-wrap">
+                    <div class="player">
+                        <div class="player__title">
+                            <h3 class="player-music__title yellow--txt-shadow">뭉게구름</h3>
+                            <p class="player-lyrics__title">이정선 작사&#47;작곡</p>
+                        </div>
+                        <div class="player__bar">
+                            <div class="player__progress">
+                                <div class="player__progress-bar"></div>
+                            </div>
+                            <div class="player__controls">
+                                <ul>
+                                    <li>
+                                        <button class="player__play-bt blue--txt"><span>재생</span></button>
+                                        <button class="player__pause-bt blue--txt"><span>일시정지</span></button>
+                                    </li>
+                                    <li>
+                                        <button class="player__replay-bt blue--txt"><span>다시듣기</span></button>
+                                    </li>
+                                </ul>
+                                <div class="player__finger finger">
+                                    <img src="./images/finger.png" alt="클릭 유도">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="music-quiz music-quiz2">
+                        <div class="music-quiz__question">
+                            <p class="music-quiz__num">2</p>에 들어갈 적절한 음악 요소는 무엇일까요?
+                        </div>
+                        <div class="music-quiz__cont">
+                            <img src="./images/music-quiz1.png" alt="">
+                            <div class="music__hidden-box first-hidden-box">2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quiz__choice">
+                    <p class="quiz__choice-txt">정답이라고 생각되는 버튼을 클릭해 주세요.</p>
+                    <ul class="quiz__choice-list quiz__choice-list2">
+                        <li><button class="quiz__choice-bt" data-value="1"><span class="quiz__choice-num"><img src="./images/quiz1-2-1_img.png" alt="온쉼표"></span>온쉼표</button></li>
+                        <li><button class="quiz__choice-bt" data-value="2"><span class="quiz__choice-num"><img src="./images/quiz1-2-2_img.png" alt="4분쉼표"></span>4분쉼표</button></li>
+                        <li><button class="quiz__choice-bt" data-value="3"><span class="quiz__choice-num"><img src="./images/quiz1-2-3_img.png" alt="16분쉼표"></span>16분쉼표</button></li>
+                    </ul>
+                </div>
+                <div class="quiz__button-wrap">
+                    <ul>
+                        <li>
+                            <button class="quiz__retry-bt purple--bt">다시 선택하기</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                        <li>
+                            <button class="quiz__answer-bt blue--bt">정답 확인</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="first-class-final" class="class-final">
+            <div class="class-final-wrap">
+                <div class="video-player">
+                    <div class="video-player__cont">
+                        <h3 class="video-player__title yellow--txt-shadow">뭉게구름</h3>
+                        <p class="video-player__lyrics">이정선 작사&#47;작곡</p>
+                    </div>
+                    <div class="video-player__progress">
+                        <div class="video-player__progress-bar"></div>
+                    </div>
+                </div>
+                <div class="video">
+                    <video width="1750" height="382" controls>
+                        <source src="./media/first_class_music.mp4" type="video/mp4">
+                    </video>                      
+                </div>
+                <div class="player__controls video-player__controls">
+                    <ul>
+                        <li>
+                            <button class="player__play-bt"><span>재생</span></button>
+                            <button class="player__pause-bt"><span>일시정지</span></button>
+                            <div class="video-player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                        <li>
+                            <button class="player__replay-bt"><span>다시듣기</span></button>
+                            <div class="video-player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bt-wrap">
+                <button class="footer__next-bt blue--bt">
+                    다음으로
+                </button>
+                <div class="footer__next__bt-finger finger">
+                    <img src="./images/finger.png" alt="클릭 유도">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2교시 -->
+        <section id="second-class" class="second-class">
+            <div class="class-wrap">
+                <div class="player">
+                    <div class="player__title">
+                        <h3 class="player-music__title yellow--txt-shadow">진도아리랑</h3>
+                        <p class="player-lyrics__title">남도민요&#40;육자배기토리&#41;</p>
+                    </div>
+                    <div class="player__bar">
+                        <div class="player__progress">
+                            <div class="player__progress-bar"></div>
+                        </div>
+                        <div class="player__controls">
+                            <ul>
+                                <li>
+                                    <button class="player__play-bt"><span>재생</span></button>
+                                    <button class="player__pause-bt"><span>일시정지</span></button>
+                                </li>
+                                <li>
+                                    <button class="player__replay-bt"><span>다시듣기</span></button>
+                                </li>
+                            </ul>
+                            <div class="player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="music">
+                    <img src="./images/second-music.png" alt="진도아리랑 악보">
+                    <div class="music__hidden-border-box hidden-border-box1 blink--effect"></div>
+                </div>
+            </div>
+            <div class="footer-bt-wrap">
+                <button class="footer__next-bt blue--bt">
+                    다음으로
+                </button>
+                <div class="footer__next__bt-finger finger">
+                    <img src="./images/finger.png" alt="클릭 유도">
+                </div>
+            </div>
+        </section>
+
+        <section id="second-class-quiz1" class="activity-quiz">
+            <div class="quiz">
+                <div class="class-wrap">
+                    <div class="player">
+                        <div class="player__title">
+                            <h3 class="player-music__title yellow--txt-shadow">진도아리랑</h3>
+                            <p class="player-lyrics__title">남도민요&#40;육자배기토리&#41;</p>
+                        </div>
+                        <div class="player__bar">
+                            <div class="player__progress">
+                                <div class="player__progress-bar"></div>
+                            </div>
+                            <div class="player__controls">
+                                <ul>
+                                    <li>
+                                        <button class="player__play-bt blue--txt"><span>재생</span></button>
+                                        <button class="player__pause-bt blue--txt"><span>일시정지</span></button>
+                                    </li>
+                                    <li>
+                                        <button class="player__replay-bt blue--txt"><span>다시듣기</span></button>
+                                    </li>
+                                </ul>
+                                <div class="player__finger finger">
+                                    <img src="./images/finger.png" alt="클릭 유도">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="music-quiz music-quiz1">
+                        <div class="music-quiz__question">
+                            아래의 시김새 표현은 어떤 소리를 의미할까요?
+                        </div>
+                        <div class="music-quiz__cont">
+                            <img src="./images/music-quiz2.png" alt="">
+                            <div class="music__hidden-border-box hidden-border-box2"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quiz__choice">
+                    <p class="quiz__choice-txt">정답이라고 생각되는 버튼을 클릭해 주세요.</p>
+                    <ul class="quiz__choice-list quiz__choice-list3">
+                        <li><button class="quiz__choice-bt" data-value="1"><span class="quiz__choice-num">1</span>떠는 소리</button></li>
+                        <li><button class="quiz__choice-bt" data-value="2"><span class="quiz__choice-num">2</span>평으로 내는 소리</button></li>
+                        <li><button class="quiz__choice-bt" data-value="3"><span class="quiz__choice-num">3</span>밀어 올리는 소리</button></li>
+                    </ul>
+                </div>
+                <div class="quiz__button-wrap">
+                    <ul>
+                        <li>
+                            <button class="quiz__retry-bt purple--bt">다시 선택하기</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                        <li>
+                            <button class="quiz__answer-bt blue--bt">정답 확인</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="second-class2" class="second-class">
+            <div class="class-wrap">
+                <div class="player">
+                    <div class="player__title">
+                        <h3 class="player-music__title yellow--txt-shadow">진도아리랑</h3>
+                        <p class="player-lyrics__title">남도민요&#40;육자배기토리&#41;</p>
+                    </div>
+                    <div class="player__bar">
+                        <div class="player__progress">
+                            <div class="player__progress-bar"></div>
+                        </div>
+                        <div class="player__controls">
+                            <ul>
+                                <li>
+                                    <button class="player__play-bt"><span>재생</span></button>
+                                    <button class="player__pause-bt"><span>일시정지</span></button>
+                                </li>
+                                <li>
+                                    <button class="player__replay-bt"><span>다시듣기</span></button>
+                                </li>
+                            </ul>
+                            <div class="player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="music">
+                    <img src="./images/second-music.png" alt="진도아리랑 악보">
+                    <div class="music__hidden-border-box hidden-border-box3 blink--effect"></div>
+                </div>
+            </div>
+            <div class="footer-bt-wrap">
+                <button class="footer__next-bt blue--bt">
+                    다음으로
+                </button>
+                <div class="footer__next__bt-finger finger">
+                    <img src="./images/finger.png" alt="클릭 유도">
+                </div>
+            </div>
+        </section>
+
+        <section id="second-class-quiz2" class="activity-quiz">
+            <div class="quiz">
+                <div class="class-wrap">
+                    <div class="player">
+                        <div class="player__title">
+                            <h3 class="player-music__title yellow--txt-shadow">진도아리랑</h3>
+                            <p class="player-lyrics__title">남도민요&#40;육자배기토리&#41;</p>
+                        </div>
+                        <div class="player__bar">
+                            <div class="player__progress">
+                                <div class="player__progress-bar"></div>
+                            </div>
+                            <div class="player__controls">
+                                <ul>
+                                    <li>
+                                        <button class="player__play-bt blue--txt"><span>재생</span></button>
+                                        <button class="player__pause-bt blue--txt"><span>일시정지</span></button>
+                                    </li>
+                                    <li>
+                                        <button class="player__replay-bt blue--txt"><span>다시듣기</span></button>
+                                    </li>
+                                </ul>
+                                <div class="player__finger finger">
+                                    <img src="./images/finger.png" alt="클릭 유도">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="music-quiz music-quiz1">
+                        <div class="music-quiz__question">
+                            아래의 시김새 표현은 어떤 소리를 의미할까요?
+                        </div>
+                        <div class="music-quiz__cont">
+                            <img src="./images/music-quiz2.png" alt="">
+                            <div class="music__hidden-border-box hidden-border-box4"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quiz__choice">
+                    <p class="quiz__choice-txt">정답이라고 생각되는 버튼을 클릭해 주세요.</p>
+                    <ul class="quiz__choice-list quiz__choice-list4">
+                        <li><button class="quiz__choice-bt" data-value="1"><span class="quiz__choice-num">1</span>구르는 소리</button></li>
+                        <li><button class="quiz__choice-bt" data-value="2"><span class="quiz__choice-num">2</span>밀어 올리는 소리</button></li>
+                        <li><button class="quiz__choice-bt" data-value="3"><span class="quiz__choice-num">3</span>꺾는 소리</button></li>
+                    </ul>
+                </div>
+                <div class="quiz__button-wrap">
+                    <ul>
+                        <li>
+                            <button class="quiz__retry-bt purple--bt">다시 선택하기</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                        <li>
+                            <button class="quiz__answer-bt blue--bt">정답 확인</button>
+                            <div class="quiz__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <section id="second-class-final" class="class-final">
+            <div class="class-final-wrap">
+                <div class="video-player video-player2">
+                    <div class="video-player__cont">
+                        <h3 class="video-player__title yellow--txt-shadow">진도아리랑</h3>
+                        <p class="video-player__lyrics">남도민요&#40;육자배기토리&#41;</p>
+                    </div>
+                    <div class="video-player__progress">
+                        <div class="video-player__progress-bar"></div>
+                    </div>
+                </div>
+                <div class="video">
+                    <video width="1750" height="480" controls autoplay>
+                        <source src="./media/second_class_music.mp4" type="video/mp4">
+                    </video>
+                      
+                </div>
+                <div class="player__controls video-player__controls">
+                    <ul>
+                        <li>
+                            <button class="player__play-bt"><span>재생</span></button>
+                            <button class="player__pause-bt"><span>일시정지</span></button>
+                            <div class="video-player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                        <li>
+                            <button class="player__replay-bt"><span>다시듣기</span></button>
+                            <div class="video-player__finger finger">
+                                <img src="./images/finger.png" alt="클릭 유도">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bt-wrap">
+                <button class="footer__next-bt blue--bt">
+                    다음으로
+                </button>
+                <div class="footer__next__bt-finger finger">
+                    <img src="./images/finger.png" alt="클릭 유도">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 활동 마무리 -->
+        <section id="activity-finish" class="activity-final">
+            <div class="activity__cont">
+                <div class="activity__cont-img">
+                    <img src="./images/activity-table.png" alt="해설">
+                    <div id="activity__cont__player1" class="activity__cont__player" data-index="1">
+                        <button class="player__play-bt">재생</button>
+                        <button class="player__pause-bt">일시정지</button>
+                        <div class="activity__cont__finger finger">
+                            <img src="./images/finger2.png" alt="클릭 유도">
+                        </div>
+                    </div>
+                    <div id="activity__cont__player2" class="activity__cont__player activity__cont__player2" data-index="2">
+                        <button class="player__play-bt">재생</button>
+                        <button class="player__pause-bt">일시정지</button>
+                        <div class="activity__cont__finger finger">
+                            <img src="./images/finger2.png" alt="클릭 유도">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="activity-bt-wrap">
+                <ul>
+                    <li>
+                        <button class="purple--bt activity__replay-bt">다시 학습하기</button>
+                        <div class="activity__cont__finger finger">
+                            <img src="./images/finger.png" alt="클릭 유도">
+                        </div>
+                    </li>
+                    <li>
+                        <button class="yellow--bt close__bt">학습 종료하기</button>
+                        <div class="activity__cont__finger finger">
+                            <img src="./images/finger.png" alt="클릭 유도">
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <div class="popup-overlay"></div>
+    </main>
+    <script src="./js/popup.js"></script>
+    <script src="./js/narration.js"></script>
+    <script src="./js/common.js"></script>
+</body>
+</html>
